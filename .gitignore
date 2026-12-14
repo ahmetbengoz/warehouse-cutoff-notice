@@ -7,3 +7,17 @@
 /solve
 __pycache__/
 /replay
+/extension/foot.zip
+/extension/waves.txt
+/extension/raw_exact.csv
+/extension/oracle_check.txt
+/extension/exact
+/extension/frontier
+/extension/stress
+/extension/stress.csv
+/figures/*.png
+/extension/window
+
+/extension/restricted
+/extension/restricted.cpp
+/extension/window_temp.csv

@@ -15,3 +15,5 @@ python summary.py | tee -a checks.log
 
 bash matched.sh
 bash replay.sh | tee replay.log
+
+bash extension/run.sh

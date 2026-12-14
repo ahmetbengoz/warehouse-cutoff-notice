@@ -1,9 +1,7 @@
+# Version 1.1.0
+
+Adds footwear WMS cohorts, transfer and travel assumptions, the narrow-frontier oracle, exact fixed-warning recurrence, bounded bidirectional search, explicit schedules, shortfall certificates, delay and overrun tests, cutoff windows, block resampling and vector figures. See extension/README.md for scope and reproduction notes.
+
 # Version 1.0.0
 
-Initial research software release candidate for tag v1.0.0.
-
-- Exact notice, time buffer and minimax additive loss computations for a frozen backlog.
-- Reproducible preparation from two external data sources with checksum verification.
-- Unit-time benchmarks, fixed-workload comparisons and multi-date order sensitivity.
-- Enumeration of small policies and deadline-by-deadline feasibility replay.
-- Formal derivations and two constructions separating extra time and notice.
+Initial exact threshold, separation results and two public order datasets. Archived at https://doi.org/10.5281/zenodo.25184355.

@@ -1,0 +1,63 @@
+daily strict crossing 43
+contracts [(0, np.int64(16)), (1, np.int64(2)), (2, np.int64(2)), (np.int64(3), 0)]
+extra tick price 0.5 costs [np.float64(16.0), np.float64(2.5), np.float64(3.0), np.float64(1.5)]
+extra tick price 4 costs [np.int64(16), np.int64(6), np.int64(10), np.int64(12)]
+extra tick price 18 costs [np.int64(16), np.int64(20), np.int64(38), np.int64(54)]
+retail strict crossing 17
+sample  block contrast  estimate     low    high
+ daily      7  minimax   132.868 130.681 134.780
+ daily      7       h0     5.132   4.604   5.637
+ daily      7      hB1    -0.231  -0.615   0.143
+ daily      7      hB2    -0.593  -0.923  -0.275
+ daily      7  covered     0.495   0.396   0.593
+ daily     14  minimax   132.868 130.560 134.594
+ daily     14       h0     5.132   4.670   5.615
+ daily     14      hB1    -0.231  -0.561   0.143
+ daily     14      hB2    -0.593  -0.824  -0.341
+ daily     14  covered     0.495   0.418   0.571
+retail      5  minimax     4.837   3.653   6.164
+retail      5       h0     2.388   1.224   3.531
+retail      5      hB1    -1.429  -2.000  -0.796
+retail      5      hB2    -1.592  -2.265  -0.918
+retail      5  covered     0.490   0.245   0.714
+retail     10  minimax     4.837   3.571   6.184
+retail     10       h0     2.388   1.265   3.408
+retail     10      hB1    -1.429  -1.878  -0.918
+retail     10      hB2    -1.592  -2.000  -1.102
+retail     10  covered     0.490   0.184   0.714
+       notice10   notice5   notice0
+rep                                
+False  3.858333  5.900000  5.900000
+True   5.525611  6.478528  6.478528
+late increases 200
+above 24          frequency  density  greedy  upper8  upper32  upper_rev  lower  upper
+mode h                                                                       
+0    0       7.324    6.448   6.000  42.467   26.867      5.276  4.152  5.248
+     10      4.962    3.657   2.410   1.752    1.733      6.276  1.648  1.695
+1    0       7.590    6.867   6.200  43.886   29.314      5.514  4.352  5.505
+     10      6.667    5.857   5.124   6.333    5.743      8.362  4.000  4.467
+large closed 295
+upper tails 0.50     4.0
+0.90     7.6
+0.95    10.8
+1.00    14.0
+Name: upper, dtype: float64
+by regime
+0 0 551 436 53 43.9752 1961.21
+0 10 178 173 101 52.0635 2108.39
+1 0 578 457 58 47.9357 2515.69
+1 10 469 420 83 49.835 3087.46
+cohort checks
+             n  orders  split  paired  linked
+n                                            
+(0, 7]     408    7362    417      53     518
+(7, 20]    226   11685   1367       8    1582
+(20, 24]    29    2118    276       0     405
+(24, 130]  105   11467   1963       0    3157
+paired nontrivial 27
+             full      half   quarter   final15
+mode h                                         
+0    0   5.247619  1.571429  0.466667  0.019048
+     10  1.695238  0.714286  0.228571  0.000000
+1    0   5.504762  1.619048  0.457143  0.009524
+     10  4.466667  1.438095  0.523810  0.019048

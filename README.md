@@ -1,10 +1,18 @@
 # Advance notice or extra time? Sequencing shared warehouse tasks before an uncertain cutoff
 
-Computational research snapshot for Ahmet Bengöz. The question is how much reliable warning or additional time suffices to attain the fully informed order count at every integer cutoff. Read THEORY.md for the model, proofs, limitations and policy reconstruction. No dispatch times, stockouts, delays or actual warehouse improvements are inferred.
+The question is how much reliable warning or additional time suffices to attain the fully informed order count at every integer cutoff. Read THEORY.md for the model, proofs, limitations and policy reconstruction. No dispatch times, stockouts, delays or actual warehouse improvements are inferred.
+
+## Release and scope
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25184354.svg)](https://doi.org/10.5281/zenodo.25184354)
+
+Version 1.1.0 adds a third source, WMS-derived wave cohorts of 1–130 jobs. The exact full-information comparator exploits a measured overlap property. The pre-message search reports lower and upper bounds. The two original samples use time ticks. The wave extension uses modeled minutes. They should not be pooled. See [wave assumptions, tests and data dictionary](extension/README.md) and [proofs](THEORY.md). The badge resolves the version family. Use the DOI of a specific archived version when citing results. [Version 1.0.0](https://doi.org/10.5281/zenodo.25184355) covers only the original experiments.
+
+![Policy loss and bounds for 105 large cohorts](figures/Figure_3.svg)
 
 ## Reproduce
 
-On Linux with GNU g++ (C++17 and OpenMP), Python 3.12 and internet access, install requirements with `python -m pip install -r requirements.txt` and run `bash run.sh`. Set OMP_NUM_THREADS=1 to reduce memory. The default uses five workers. Original files are downloaded into the current directory and checked before processing. For offline use put orders.csv and uci.zip there first. Output files are replaced. Run in a copy to compare against the included tables. No data from a prior simulation or any company system are required.
+On Linux with GNU g++ (C++17 and OpenMP), Python 3.12 and internet access, install requirements with `python -m pip install -r requirements.txt` and run `bash run.sh`. Set OMP_NUM_THREADS=1 to reduce memory. The default uses five workers. Original files are downloaded into the current directory and checked before processing. For offline use put orders.csv and uci.zip there and the footwear archive at extension/foot.zip first. Check SHA256SUMS before replay. Timing and software-dependent logs can change on rerun. Output files are replaced. Run in a copy to compare against the included tables. No data from a prior simulation or any company system are required.
 
 ## Observations and scenario construction
 
