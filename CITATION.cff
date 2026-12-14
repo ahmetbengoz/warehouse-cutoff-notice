@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the software version used for your analysis."
+title: "Advance notice or extra time? Sequencing shared warehouse tasks before an uncertain cutoff"
+type: software
+authors:
+  - family-names: "Bengöz"
+    given-names: "Ahmet"
+    orcid: "https://orcid.org/0000-0002-5772-4734"
+version: "1.0.0"
+repository-code: "https://github.com/ahmetbengoz/warehouse-cutoff-notice"
+keywords:
+  - order fulfillment
+  - incremental optimization
+  - advance notice
+  - scheduling

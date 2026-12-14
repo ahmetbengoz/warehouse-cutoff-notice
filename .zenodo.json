@@ -1,0 +1,12 @@
+{
+  "title": "Advance notice or extra time? Sequencing shared warehouse tasks before an uncertain cutoff",
+  "description": "Reproducible research software for computing exact advance notice and extra time requirements under uncertain deadlines. Includes mathematical derivations, C++ solvers, Python preprocessing, policy validation and scenario results for two public demand datasets. Original transaction files are excluded.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [{"name": "Bengöz, Ahmet", "orcid": "0000-0002-5772-4734"}],
+  "keywords": ["order fulfillment", "scheduling", "incremental optimization", "advance notice"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.14211836", "relation": "requires", "scheme": "doi"},
+    {"identifier": "10.24432/C5BW33", "relation": "requires", "scheme": "doi"}
+  ]
+}
