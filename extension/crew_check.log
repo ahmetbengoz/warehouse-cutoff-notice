@@ -1,0 +1,26 @@
+Exhaustive informed curve deadlines incl zero, prefix checks 6344 19032
+      fixed  notice  gain
+rule                     
+0      1107     795   312
+1       985     720   265
+2       957     676   281
+strict reductions by rule rule
+0    79
+1    69
+2    68
+dtype: int64
+best fixed, same list replay, best adaptive, strict fixed replay 910 696 632 70
+cohorts improved on all, none 59 22
+                    forward  backward  both  combined  fwin  bwin
+h  width alternate                                               
+0  8     0             4608       596   595       589     1    93
+         1             1386       596   589       585     6    67
+   32    0             3078       579   579       578     0    74
+         1              968       581   579       578     2    35
+10 8     0              665      1653   658       471    68     4
+         1              578       607   513       470    39     9
+   32    0              603       878   584       469    38     3
+         1              544       542   494       467    25     6
+Small best-of-three gap (sum, maximum, exact count) fixed 61 18 209
+Small best-of-three gap (sum, maximum, exact count) notice 109 18 193
+Large horizons, evaluated deadlines 87 610 21364

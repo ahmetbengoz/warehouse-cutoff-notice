@@ -8,7 +8,7 @@ The question is how much reliable warning or additional time suffices to attain 
 
 Version 1.1.0 adds a third source, WMS-derived wave cohorts of 1–130 jobs. The exact full-information comparator exploits a measured overlap property. The pre-message search reports lower and upper bounds. The two original samples use time ticks. The wave extension uses modeled minutes. They should not be pooled. See [wave assumptions, tests and data dictionary](extension/README.md) and [proofs](THEORY.md). The badge resolves the version family. Use the DOI of a specific archived version when citing results. [Version 1.0.0](https://doi.org/10.5281/zenodo.25184355) covers only the original experiments.
 
-Paired bounds certify a strict benefit of ten minutes of notice in 32 of 105 large travel cohorts and no benefit in 48. This split depends on the modeled durations. The extension also checks non-idling two-crew lists on small cohorts.
+Paired bounds certify a strict benefit of ten minutes of notice in 32 of 105 large travel cohorts and no benefit in 48. This split depends on the modeled durations. The extension checks non-idling two-crew lists by enumeration on small cohorts and by exact continuation for three priority rules through 130 waves. The initial lists on large cohorts are heuristic.
 
 ![Policy loss and bounds for 105 large cohorts](figures/Figure_3.svg)
 
