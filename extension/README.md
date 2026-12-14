@@ -23,3 +23,12 @@ Mode 1 adds 120 D/4066 seconds before rounding. D sums horizontal Manhattan dist
 - small.py checks the exact and bounded algorithms by permutation enumeration. validate.py compares the frontier oracle with subset enumeration for every eligible case and tests the search certificates. analysis.py checks delay and stress ordering. The claims apply only to the instances and parameter settings computed.
 
 For a new job set, use the input format of waves.txt. One line contains integer cohort id, mode, n, order count, the n durations, then for each order a count and that many distinct sorted zero-based task IDs. frontier.cpp checks at most one straddling order per cut and at most 192 tasks. The exact executable accepts arbitrary incidences at its smaller size limits. Never compile with assertions disabled.
+
+## Additional paired checks
+
+After manifests.py, run bash extra.sh for the five coefficient variants. It uses seven concurrent workers. The last four lines of run.sh include this and the exhaustive extension. The main portfolio is unchanged.
+
+- variants.txt is generated locally for n > 24. Variant 0 uses (15,1.5,120), 1 (10,1,120), 2 (20,2,120), 3 (15,1.5,60), 4 (15,1.5,240). Coefficients multiply line count, quantity and distance divided by the reference median. Add 180 seconds and round up to minutes.
+- robustness.csv gives the original portfolio bounds and replay10 (use that row's baseline with ten minutes of recourse). For variant 0 only, width8 and width32 take the better of both directions at equal width and the three priority rules. rank32 puts descending completed reward before cumulative loss after sorting by peak. These exploratory alternatives do not modify the main bounds.
+- parallel.csv covers all 3–8 wave travel cohorts. Join cohorts.csv on id and filter operators > 1 for the 235 matched cases. fixed, notice and full denote exact minimum worst shortfalls over non-idling lists with 0, 10 and T minutes of notice. Crew count is imposed. No recorded staffing schedule is reconstructed.
+- paired.py checks 236 one-crew results against exact_results.csv, reconciles the base variant and produces paired.log. Counts of positive and zero gains use the cohort bounds in THEORY.md. Sums in the sensitivity output are divided by 105 for means.

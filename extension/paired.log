@@ -1,0 +1,28 @@
+Serial enumeration checks 236
+           fixed      notice        gain
+size  235.000000  235.000000  235.000000
+sum   853.000000  480.000000  373.000000
+mean    3.629787    2.042553    1.587234
+           fixed      notice        gain
+size  235.000000  235.000000  235.000000
+sum   958.000000  605.000000  353.000000
+mean    4.076596    2.574468    1.502128
+gain with two vs one gain
+ 0    132
+-1     59
+ 1     44
+Name: count, dtype: int64
+variant fixed replay adaptive pooled lower upper positive zero 0 578 482 469 467 71 158 32 48
+width8     589.0
+width32    578.0
+rank32     578.0
+dtype: float64 9 2
+width8     471.0
+width32    469.0
+rank32     467.0
+dtype: float64 2 2
+base lower 71 32 paired replay improvements 38 14 2
+variant fixed replay adaptive pooled lower upper positive zero 1 542 293 203 203 240 344 85 11
+variant fixed replay adaptive pooled lower upper positive zero 2 599 580 576 574 15 37 5 86
+variant fixed replay adaptive pooled lower upper positive zero 3 576 313 236 236 237 353 83 15
+variant fixed replay adaptive pooled lower upper positive zero 4 593 589 594 589 2 12 1 96

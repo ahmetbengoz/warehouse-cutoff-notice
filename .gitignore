@@ -21,3 +21,6 @@ __pycache__/
 /extension/restricted
 /extension/restricted.cpp
 /extension/window_temp.csv
+/extension/variants.txt
+/extension/parallel
+/extension/robustness

@@ -36,6 +36,7 @@ print('positive rows, orders, waves, linked waves, median coordinate distance',l
 # Fill unmatched waves by leave-cohort-out medians in five-SKU bands.
 linked=pd.DataFrame({'distance':pd.Series(dist),'band':(lines-1)//5,'date':a.groupby('waveNumber').date.first()}).dropna()
 audit=[]
+sensitivity=open("variants.txt","w")
 with open('waves.txt','w') as f:
  for i,(date,g) in enumerate(a.groupby('date')):
   jobs=sorted(g.waveNumber.unique()); ids={v:j for j,v in enumerate(jobs)}
@@ -46,9 +47,14 @@ with open('waves.txt','w') as f:
   typical=train.groupby('band').distance.median().to_dict()
   fallback=train.distance.median()
   route={x:dist.get(x,typical.get((lines[x]-1)//5,fallback)) for x in jobs}
+  if len(jobs)>24:
+   for variant,(l,u,v) in enumerate([(15,1.5,120),(10,1,120),(20,2,120),(15,1.5,60),(15,1.5,240)]):
+    times=[int(np.ceil((180+l*lines[x]+u*q[x]+v*route[x]/med)/60)) for x in jobs]
+    print(i,variant,len(jobs),len(orders),*times,*(v for s in orders for v in [len(s),*s]),file=sensitivity)
   for mode in [0,1]:
    times=[int(np.ceil((base[x]+(120*route[x]/med if mode else 0))/60)) for x in jobs]
    print(i,mode,len(jobs),len(orders),*times,*(v for s in orders for v in [len(s),*s]),file=f)
 r=pd.DataFrame(audit,columns=['id','n','orders','split','paired','operators','linked'])
 print(r.sum());print(r.groupby('paired').n.describe())
 r.to_csv('cohorts.csv',index=False)
+sensitivity.close()

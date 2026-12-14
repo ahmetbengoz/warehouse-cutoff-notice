@@ -6,9 +6,10 @@ using Mask=array<unsigned long long,3>;
 using Clock=chrono::steady_clock;
 bool has(const Mask& s,int j){return (s[j/64]>>(j%64))&1;}
 Mask add(Mask s,int j){s[j/64]|=1ULL<<(j%64);return s;}
+bool alternate=false;
 struct State{
  string seq;Mask s{};int t=0,r=0,total=0,val=0;
- bool operator<(const State& z)const{return tie(r,total,z.val,s)<tie(z.r,z.total,val,z.s);}
+ bool operator<(const State& z)const{if(alternate)return tie(r,z.val,total,s)<tie(z.r,val,z.total,z.s);return tie(r,total,z.val,s)<tie(z.r,z.total,val,z.s);}
 };
 int n,m,T,H;V p,F,freq;vector<V> orders;
 V oracle(){

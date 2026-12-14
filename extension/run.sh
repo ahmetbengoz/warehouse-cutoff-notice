@@ -14,3 +14,7 @@ python analysis.py | tee analysis.log
 python figures.py
 
 python restricted.py | tee restricted.log
+bash extra.sh
+g++ -O3 -std=c++17 parallel.cpp -o parallel
+./parallel < waves.txt > parallel.csv
+python paired.py | tee paired.log
