@@ -1,0 +1,10 @@
+PASS 4000 time-expanded optima and 27 boundary tests
+PASS small 78720 witnesses
+PASS jitter 78720 witnesses
+PASS dense 840 witnesses
+PASS large 630 witnesses
+PASS retry 14 witnesses
+PASS random 810 witnesses
+PASS initial 735 witnesses
+PASS displaced 451 witnesses
+PASS 1942 calendar triples by direct time-indexed Bellman DP

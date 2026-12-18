@@ -1,8 +1,8 @@
 {
-  "title": "Advance notice or extra time? Sequencing shared warehouse tasks before an uncertain cutoff",
-  "description": "Software for advance notice and extra time under uncertain cutoffs. Includes exact algorithms, bounded search, wave-based WMS experiments, stress tests, figures and reproducible results from three public sources. Processing durations are modeled. Raw records are excluded.",
+  "title": "When should a scheduler wait for a deadline announcement? Sharp calendar bounds and exact algorithms for shared tasks — research software",
+  "description": "Exact scheduling algorithms for an announced deadline on a discrete calendar. Includes jump search, an initial-hold comparison, opportunity calendars with timing tolerance, direct dynamic programming checks and reproducible results. Job durations and deadlines are scenarios. The earlier benchmarks are retained.",
   "upload_type": "software",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "creators": [
     {
       "name": "Bengöz, Ahmet",
@@ -10,10 +10,11 @@
     }
   ],
   "keywords": [
-    "order fulfillment",
     "scheduling",
-    "incremental optimization",
-    "advance notice"
+    "minimax regret",
+    "idle time",
+    "advance notice",
+    "dynamic programming"
   ],
   "related_identifiers": [
     {

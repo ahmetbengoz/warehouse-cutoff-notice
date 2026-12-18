@@ -1,3 +1,7 @@
+# Version 2.0.0
+
+Adds exact calendar-aware search, initial-hold and unrestricted-wait policies, timing tolerance, threshold restarts, structured and unstructured benchmarks, explicit time-indexed validation, witness replay, figures and reproducibility logs under cert/. Retains the earlier non-idling scripts, input preparation and benchmark portfolio. For this study start with bash cert/run.sh. The root run.sh is for the earlier study.
+
 # Version 1.1.0
 
 Adds footwear WMS cohorts, transfer and travel assumptions, the narrow-frontier oracle, exact fixed-warning recurrence, bounded bidirectional search, explicit schedules, shortfall certificates, delay and overrun tests, cutoff windows, block resampling and vector figures. See extension/README.md for scope and reproduction notes.

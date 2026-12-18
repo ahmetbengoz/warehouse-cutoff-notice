@@ -25,3 +25,10 @@ __pycache__/
 /extension/parallel
 /extension/robustness
 /extension/crews
+
+/cert/cal
+/cert/grid
+/cert/*.csv
+/cert/*.log
+/cert/output/
+/extension/foot.tmp
