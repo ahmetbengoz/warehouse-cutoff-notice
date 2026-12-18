@@ -1,8 +1,8 @@
 {
-  "title": "When should a scheduler wait for a deadline announcement? Sharp calendar bounds and exact algorithms for shared tasks — research software",
-  "description": "Exact scheduling algorithms for an announced deadline on a discrete calendar. Includes jump search, an initial-hold comparison, opportunity calendars with timing tolerance, direct dynamic programming checks and reproducible results. Job durations and deadlines are scenarios. The earlier benchmarks are retained.",
+  "title": "Scheduling shared tasks under an uncertain deadline: Sharp bounds on the value of waiting and exact algorithms — research software",
+  "description": "Exact scheduling on discrete calendars with a common deadline announcement. Includes waiting policies, lead thresholds, conditional bounds, scenario MILP checks, set-union knapsack and graph inputs, and timing stress tests. Processing times and deadlines are scenarios.",
   "upload_type": "software",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "creators": [
     {
       "name": "Bengöz, Ahmet",

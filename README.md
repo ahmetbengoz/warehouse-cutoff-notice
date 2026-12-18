@@ -1,12 +1,18 @@
-# When should a scheduler wait for a deadline announcement? Sharp calendar bounds and exact algorithms for shared tasks
+# Scheduling shared tasks under an uncertain deadline: Sharp bounds on the value of waiting and exact algorithms
 
-Research software · version 2.0.0 · Ahmet Bengöz
+Research software · version 2.1.0 · Ahmet Bengöz
 
 A reliable announcement can make it worthwhile to leave a machine idle even when every task is available. The [calendar experiments](cert/README.md) compare immediate dispatch, a single initial delay and unrestricted pauses. See the [algorithm notes](cert/THEORY.md). No realized warehouse saving is estimated.
 
+## Replicate the full study
+
+Run the calendar study below first, followed by bash research/run.sh. The [extended instructions](research/README.md) cover the external source archives, offline inputs and the separate full-capacity control. The [reference results](research/reference/) distinguish optimal losses, bounded searches and performance of a fixed plan under perturbation.
+
+The new experiments compute both lead curves on 19,680 calendar designs, compare the subset method against 228 scenario MILP optima, and check 26,271 paired values by direct enumeration. They also measure the effect of crossing width and timing conventions. A nominal gain may reverse when a plan is used outside its design calendar.
+
 ## Reproduce the calendar study
 
-Install requirements.txt under Python 3.12 and run `bash cert/run.sh` on Linux with GNU g++ and curl. Start from a clean copy. The script regenerates the structured input from [Furlan de Assis, version 1](https://doi.org/10.17632/pf2w725pw3.1), checks its digest, solves the instances, compares objective SHA-256 digests, draws the plots and replays the witnesses. The matching file extension/portfolio.csv supplies warm starts. All other datasets below belong to earlier experiments.
+Install requirements.txt under Python 3.12 and run `bash cert/run.sh` on Linux with GNU g++ and curl. Start from a clean copy. The script regenerates the structured input from [Furlan de Assis, version 1](https://doi.org/10.17632/pf2w725pw3.1), checks its digest, solves the instances, compares objective SHA-256 digests, draws the plots and replays the witnesses. The matching file extension/portfolio.csv supplies warm starts. The earlier scripts below are retained for comparison.
 
 * For 328 small cohorts the full phase sweep yields 735 strict improvements in 39,360 paired cases. Of those, 164 require the option to pause after work has started. With a one-minute enlargement on each side, 451 cases improve, including only 92 of the original 735.
 * For 105 larger cohorts all 420 dense-calendar values are resolved, including 125 previously open bounds. Of 315 large calendar comparisons under the handling-and-travel scenario, three benefit strictly from waiting.

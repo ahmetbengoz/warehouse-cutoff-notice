@@ -32,3 +32,17 @@ __pycache__/
 /cert/*.log
 /cert/output/
 /extension/foot.tmp
+
+/research/data/
+/research/*.csv
+/research/*.in
+/research/*.log
+/research/early.json
+/research/Figure_*
+/research/solve
+/research/pauses
+/research/shocks
+/research/wide
+/research/wide.tmp.cpp
+/research/curves
+/research/tie

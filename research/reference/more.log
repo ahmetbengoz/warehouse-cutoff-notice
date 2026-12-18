@@ -1,0 +1,23 @@
+N {0: 24} [0.011437530999998499, 0.04858818500001403, 0.08329780895000584] 375140 Empty DataFrame
+Columns: [n, k, wait, oracle, elapsed, status, loss, lb, gap, nodes, rss]
+Index: []
+W {0: 24} [0.0142416174999908, 0.0415904017999935, 0.04675167370001814] 375140 Empty DataFrame
+Columns: [n, k, wait, oracle, elapsed, status, loss, lb, gap, nodes, rss]
+Index: []
+1 94 413 -1689 500 487
+2 23 584 -3027 659 658
+3 19 597 -3165 670 669
+5 12 612 -3355 675 674
+       alignment        cv         n  ...         K    shared     width
+win                                   ...                              
+False   0.198461  0.179524  6.581851  ...  5.559016  0.114092  0.954356
+True    0.124047  0.215362  6.933333  ...  7.965986  0.084094  0.949660
+
+[2 rows x 8 columns]
+         n  unions  eligible  saved
+min   85.0     NaN       NaN    NaN
+max  500.0    70.0      25.0    NaN
+sum    NaN     NaN       NaN    6.0
+status
+1    30
+Name: count, dtype: int64

@@ -1,3 +1,7 @@
+# Version 2.1.0
+
+Adds warning curves, attainable-start and completion bounds, pause counts, two-date support enumeration, independent scenario and exhaustive tests, width experiments, controlled and external inputs, fixed-policy tests and perturbation checks. Run bash cert/run.sh followed by bash research/run.sh.
+
 # Version 2.0.0
 
 Adds exact calendar-aware search, initial-hold and unrestricted-wait policies, timing tolerance, threshold restarts, structured and unstructured benchmarks, explicit time-indexed validation, witness replay, figures and reproducibility logs under cert/. Retains the earlier non-idling scripts, input preparation and benchmark portfolio. For this study start with bash cert/run.sh. The root run.sh is for the earlier study.
