@@ -1,3 +1,7 @@
+# Version 2.2.0
+
+Adds exact nominal-versus-enlarged loss frontiers, tests of the sharp internal-pause bound, an independent clock recursion, cold solver comparisons, screening timings, correlated duration stress and extra encodings and phases. Run bash research/run22.sh after both earlier reproduction steps.
+
 # Version 2.1.0
 
 Adds warning curves, attainable-start and completion bounds, pause counts, two-date support enumeration, independent scenario and exhaustive tests, width experiments, controlled and external inputs, fixed-policy tests and perturbation checks. Run bash cert/run.sh followed by bash research/run.sh.

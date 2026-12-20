@@ -1,12 +1,14 @@
 # Scheduling shared tasks under an uncertain deadline: Sharp bounds on the value of waiting and exact algorithms
 
-Research software · version 2.1.0 · Ahmet Bengöz
+Research software · version 2.2.0 · Ahmet Bengöz
 
 A reliable announcement can make it worthwhile to leave a machine idle even when every task is available. The [calendar experiments](cert/README.md) compare immediate dispatch, a single initial delay and unrestricted pauses. See the [algorithm notes](cert/THEORY.md). No realized warehouse saving is estimated.
 
+The main decision is whether to dispatch immediately when the calendar may be incomplete. Enforcing the same nominal loss cap for both classes preserves the advantage of additional choices. Preserving each separate nominal optimum can instead lead to a large difference on the wider calendar. The 2.2.0 suite includes a sharp pause-count construction, constrained frontiers, a three-policy solver comparison, multi-phase and correlation checks, and screening times.
+
 ## Replicate the full study
 
-Run the calendar study below first, followed by bash research/run.sh. The [extended instructions](research/README.md) cover the external source archives, offline inputs and the separate full-capacity control. The [reference results](research/reference/) distinguish optimal losses, bounded searches and performance of a fixed plan under perturbation.
+Run the calendar study below first, followed by bash research/run.sh and bash research/run22.sh. The [extended instructions](research/README.md) cover the external source archives, offline inputs and the separate full-capacity control. The [reference results](research/reference/) distinguish optimal losses, bounded searches and performance of a fixed plan under perturbation.
 
 The new experiments compute both lead curves on 19,680 calendar designs, compare the subset method against 228 scenario MILP optima, and check 26,271 paired values by direct enumeration. They also measure the effect of crossing width and timing conventions. A nominal gain may reverse when a plan is used outside its design calendar.
 

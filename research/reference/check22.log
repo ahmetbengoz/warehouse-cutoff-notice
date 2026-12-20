@@ -1,0 +1,46 @@
+cap22 23756 806a8fdfa61b6a58fd8a32cc50b8bbb73b5550d78d2d660e6566ef8ccb9dbe2b
+screen 354240 1e0d2b3c9dc802e2bd89354994ebde13b744b7706281cf71cef6653b96b09618
+trade 8504 95f059386a2fb48f59271b6ae91c76c010b85a1f07bac0237d88607c5c0d7b11
+phases 378 eac47982e2414b8a6c9f0ed0f83128ab662b9e6ed594872c8ec7062e765c40b8
+encoding 144 c1fa0e7bff149d2e3422fec5c71c2598bd8e198d83be7f23da79a186af02ae83
+cold 129 4341fd84a188edeeab792f67e366434a306587d563bd93214b252425bddd626c
+stress 96096 5e1240b8417fa58021559db2a0d6a1981509b07b1492ad3bb0543c2cf25e9fb5
+dated 36 5c1e982a19914cbe5b8cff178c3569970c6a4b31ccca7353ac6ce85771bed5c9
+
+Panel zeros and strict gains 18 10 1
+              width    oracle  ordering    peak
+group   mode                                   
+SUKP    0      18.5  0.005771  0.000015  1972.0
+        1      19.0  0.004500  0.000200  1583.0
+        2      14.0  0.005889  0.000500  1924.0
+cluster 0       6.0  0.000928  0.000012   160.0
+        1      11.0  0.000658  0.000124   173.0
+        2       6.0  0.000641  0.000281   150.0
+hub     0      11.5  0.001011  0.000012   229.5
+        1      11.5  0.000701  0.000127   147.0
+        2       9.5  0.000936  0.000313   229.0
+random  0      20.5  0.002620  0.000013   468.0
+        1      18.5  0.001083  0.000156   256.0
+        2      12.5  0.001727  0.000385   276.0
+special    0.001019
+subset     0.000109
+dtype: float64
+Nominal one-order advantages 436
+common
+False    611
+True     124
+dtype: int64
+screen T (39360,)
+     tlow  thigh
+arm             
+0      15    135
+1      15    135
+2      15    135
+cases strict fixed X  status
+I  0         33
+   1         10
+N  0         32
+   1         11
+W  0         33
+   1         10
+dtype: int64
