@@ -58,3 +58,9 @@ __pycache__/
 /research/retain.tmp
 /research/retain.tmp.cpp
 /research/audit_retain
+
+/research/bench23
+/research/equal23
+/research/second23
+/research/*.tmp.cpp
+/research/*.tmp.py

@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "Please cite the software version used for your analysis."
-title: "Scheduling shared tasks under an uncertain deadline: Sharp bounds on the value of waiting and exact algorithms — research software"
+title: "Waiting or advance warning? Sharp bounds and robust service guarantees in single-machine scheduling — research software"
 type: software
 authors:
   - family-names: "Bengöz"
     given-names: "Ahmet"
     orcid: "https://orcid.org/0000-0002-5772-4734"
-version: "2.2.0"
+version: "2.3.0"
 repository-code: "https://github.com/ahmetbengoz/warehouse-cutoff-notice"
 keywords:
   - order fulfillment

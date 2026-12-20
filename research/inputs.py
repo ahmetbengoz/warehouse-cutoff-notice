@@ -4,14 +4,18 @@ from pathlib import Path
 from collections import Counter
 import pandas as pd
 from itertools import combinations
-urls=[None,None,"https://codeload.github.com/optframe/instances-sukp/zip/refs/heads/main","https://raw.githubusercontent.com/dynaroars/npbench/master/instances/clique/DIMACS_cliques/brock200_1.clq.b","https://raw.githubusercontent.com/dynaroars/npbench/master/instances/clique/DIMACS_cliques/hamming6-2.clq.b","https://raw.githubusercontent.com/dynaroars/npbench/master/instances/clique/DIMACS_cliques/johnson8-2-4.clq.b","https://raw.githubusercontent.com/dynaroars/npbench/master/instances/clique/DIMACS_cliques/p_hat300-1.clq.b","https://raw.githubusercontent.com/dynaroars/npbench/master/instances/clique/DIMACS_cliques/C125.9.clq.b","https://raw.githubusercontent.com/dynaroars/npbench/master/instances/clique/DIMACS_cliques/c-fat200-1.clq.b"]
+urls=[None,None,"https://codeload.github.com/optframe/instances-sukp/zip/071022d927ada5924ccef87464c7ac98ae93db18","https://raw.githubusercontent.com/dynaroars/npbench/eb5ebad7723dad15f29475329cd31047015ba368/instances/clique/DIMACS_cliques/brock200_1.clq.b","https://raw.githubusercontent.com/dynaroars/npbench/eb5ebad7723dad15f29475329cd31047015ba368/instances/clique/DIMACS_cliques/hamming6-2.clq.b","https://raw.githubusercontent.com/dynaroars/npbench/eb5ebad7723dad15f29475329cd31047015ba368/instances/clique/DIMACS_cliques/johnson8-2-4.clq.b","https://raw.githubusercontent.com/dynaroars/npbench/eb5ebad7723dad15f29475329cd31047015ba368/instances/clique/DIMACS_cliques/p_hat300-1.clq.b","https://raw.githubusercontent.com/dynaroars/npbench/eb5ebad7723dad15f29475329cd31047015ba368/instances/clique/DIMACS_cliques/C125.9.clq.b","https://raw.githubusercontent.com/dynaroars/npbench/eb5ebad7723dad15f29475329cd31047015ba368/instances/clique/DIMACS_cliques/c-fat200-1.clq.b"]
 def get(i):
  f=Path('data/f'+str(i))
  if not f.exists():subprocess.run(['curl','-fsSL',urls[i],'-o',str(f)],check=True)
  return f
 def sukp():
  z=zipfile.ZipFile(get(2))
- for k in sorted(z.namelist()):
+ members=[k for k in sorted(z.namelist()) if re.search('/sukp[0-9]+_',k)]
+ assert len(members)==30
+ digest=hashlib.sha256(b''.join(k.split('/',1)[1].encode()+b'\0'+hashlib.sha256(z.read(k)).digest() for k in members)).hexdigest()
+ assert digest=='03b7c2a0f88caa1ef88ca2941ff7c439fd5df9d4b33bdf7dc4c0d99aba601f70'
+ for k in members:
   if not re.search('/sukp[0-9]+_',k):continue
   rows=z.read(k).decode().splitlines();m,n,e,c=map(int,rows[0].split())
   w=list(map(int,rows[1].split()));p=list(map(int,rows[2].split()));E=[set() for _ in w]

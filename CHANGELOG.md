@@ -1,3 +1,7 @@
+# Version 2.3.0
+
+Compare both policy classes at the same wider guarantee. Check both constrained optima by a second clock recursion. Add tolerance curves, paired priority scenarios, two matched solver panels, and pinned external inputs.
+
 # Version 2.2.0
 
 Adds exact nominal-versus-enlarged loss frontiers, tests of the sharp internal-pause bound, an independent clock recursion, cold solver comparisons, screening timings, correlated duration stress and extra encodings and phases. Run bash research/run22.sh after both earlier reproduction steps.

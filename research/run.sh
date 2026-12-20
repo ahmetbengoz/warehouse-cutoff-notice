@@ -4,7 +4,7 @@ cd "$(dirname "$0")"
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 if [[ ${1:-} != --prepared ]]; then
  python inputs.py >build.log
- sha256sum -c sources.sha256
+ tail -n +2 sources.sha256 | sha256sum -c -
  python prepare_two.py
 fi
 for name in solve curves pauses tie shocks; do
