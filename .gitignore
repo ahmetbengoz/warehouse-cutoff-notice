@@ -55,3 +55,6 @@ __pycache__/
 /research/stress.tmp.cpp
 /research/Main*.png
 /research/Main*.eps
+/research/retain.tmp
+/research/retain.tmp.cpp
+/research/audit_retain

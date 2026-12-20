@@ -7,6 +7,8 @@ sed -n '/^int main()/q;p' tie.cpp > lex.inc
 for f in cold frontier22 screen dated; do g++ -O3 -std=c++17 "$f.cpp" -o "$f"; done
 g++ -O3 -std=c++17 ../cert/calendar.cpp -o ../cert/cal
 python front22.py
+python retain.py >retention.log
+diff reference/retention.log retention.log
 python -u tick22.py >tick22.log
 diff reference/tick22.log tick22.log
 python phase22.py

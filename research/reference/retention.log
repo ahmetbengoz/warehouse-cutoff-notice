@@ -1,0 +1,45 @@
+Radius 1 rows 2641 max concession 10
+Complete advantage / part / none / worse 248 15 385 87
+shift   0    1   2   3   4   5   6   7   8   9   10
+gain                                               
+1      150  227  32  14   9   2   1   1   0   0   0
+2       46    4  86   5   3   2   2   1   0   0   0
+3       24    2   4  34   2   5   0   0   0   1   0
+4        9    0   0   0  15   3   0   0   0   0   0
+5        5    1   1   0   0   4   3   0   0   0   0
+6        3    0   0   0   0   0   6   0   0   0   0
+7        4    0   0   1   0   0   1   8   0   0   0
+8        6    0   0   0   0   0   0   0   4   1   0
+9        1    0   0   0   0   0   0   0   0   0   0
+10       0    0   0   0   0   0   0   0   0   0   1
+11       0    0   0   1   0   0   0   0   0   0   0
+cohort mean share retaining at least one 0.3585625373504161
+retained fraction of aggregate 510 1398
+separate one-order gains shift   0    1   2   3   4   5   6   7   8   9   10
+gain                                               
+False   98    7  91  41  20  14  12   9   4   2   1
+True   150  227  32  14   9   2   1   1   0   0   0
+Radius 2 rows 3080 max concession 11
+Complete advantage / part / none / worse 77 8 495 155
+shift  0    1    2   3   4   5   6   7   8   9   10  11
+gain                                                   
+1      60  280   44  27  17   3   2   1   1   0   0   1
+2      12    2  106  10   5   6   5   3   0   0   0   0
+3       1    0    1  56   4   5   1   1   1   1   1   0
+4       3    0    0   0  19   4   0   1   0   0   0   0
+5       0    0    0   0   1   8   4   0   0   1   0   0
+6       1    0    0   0   0   0   6   1   0   1   0   0
+7       0    3    0   1   0   0   0   8   1   0   0   1
+8       0    0    0   0   0   0   0   0  10   1   0   0
+9       0    0    0   0   0   0   0   0   0   0   0   1
+10      0    0    0   0   0   0   0   0   0   0   1   0
+11      0    0    0   0   0   0   0   0   0   0   0   1
+cohort mean share retaining at least one 0.10997146792601338
+retained fraction of aggregate 131 1398
+separate one-order gains shift  0    1    2   3   4   5   6   7   8   9   10  11
+gain                                                   
+False  17    5  107  67  29  23  16  14  12   4   2   3
+True   60  280   44  27  17   3   2   1   1   0   0   1
+5180 overlapping optimum checks
+SHA256 38de9bd9dd45e7135403bfe527b93c913c0d45cb997096495f1fabfa831e5269
+Independent inverse DP matches 1470 wide dispatch and nominal retention optima
