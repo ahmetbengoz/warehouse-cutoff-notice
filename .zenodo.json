@@ -1,8 +1,8 @@
 {
   "title": "Waiting or advance warning? Sharp bounds and robust service guarantees in single-machine scheduling — research software",
-  "description": "Exact scheduling on discrete calendars with a common deadline announcement. Includes waiting policies, lead thresholds, conditional bounds, scenario MILP checks, set-union knapsack and graph inputs, and timing stress tests. Processing times and deadlines are scenarios.",
+  "description": "Code, input transformations and checks for single-machine scheduling with a reliable deadline announcement. The study compares waiting and immediate dispatch under common service limits. Version 2.3.1 adds publication figures and a reproducibility check against archived solver results. Processing times and deadlines are modeled. Earlier replication scripts remain available in the repository.",
   "upload_type": "software",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "creators": [
     {
       "name": "Bengöz, Ahmet",

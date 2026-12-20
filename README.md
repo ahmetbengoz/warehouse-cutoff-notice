@@ -1,10 +1,14 @@
 # Waiting or advance warning? Sharp bounds and robust service guarantees in single-machine scheduling
 
-Research software · version 2.3.0 · Ahmet Bengöz
+Research software · version 2.3.1 · Ahmet Bengöz
 
 A reliable announcement can make it worthwhile to leave a machine idle even when every task is available. The [calendar experiments](cert/README.md) compare immediate dispatch, a single initial delay and unrestricted pauses. See the [algorithm notes](cert/THEORY.md). No realized warehouse saving is estimated.
 
 The main decision is whether to dispatch immediately when the calendar may be incomplete. Enforcing the same nominal loss cap for both classes preserves the advantage of additional choices. Preserving each separate nominal optimum can instead lead to a large difference on the wider calendar. Under a common one-minute-expanded guarantee, 478 of 39,360 designs benefit on the original dates, including 197 former ties. These are paired design counts. Version 2.3.0 adds matched inverse optima, reward weights, tolerance curves and two shared-oracle panels. The earlier suite includes a sharp pause-count construction, constrained frontiers, a three-policy solver comparison, multi-phase and correlation checks, and screening times.
+
+## Publication figures in 2.3.1
+
+From research/, run python final_figures.py for article Figures 3–5. The script reads frozen publication summaries. For Figures 1–2 and the earlier sensitivity curves now in Supplement S1 use the preceding pipeline as described below. The new views separate retained improvements from performance under a common wider guarantee. The underlying optimizers, data and experiment designs are unchanged.
 
 ## Replicate the full study
 

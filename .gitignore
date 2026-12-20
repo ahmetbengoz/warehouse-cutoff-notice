@@ -64,3 +64,5 @@ __pycache__/
 /research/second23
 /research/*.tmp.cpp
 /research/*.tmp.py
+/research/Final*.png
+/research/Final*.eps

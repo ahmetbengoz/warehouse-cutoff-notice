@@ -1,3 +1,7 @@
+# Version 2.3.1
+
+Add the final solver comparison, common-limit gain breakdown, decision diagram and frozen figure inputs. Check the figure inputs against the distributed results with python final_figures.py --audit inside research/. No solver or dataset changes.
+
 # Version 2.3.0
 
 Compare both policy classes at the same wider guarantee. Check both constrained optima by a second clock recursion. Add tolerance curves, paired priority scenarios, two matched solver panels, and pinned external inputs.

@@ -6,7 +6,7 @@ authors:
   - family-names: "Bengöz"
     given-names: "Ahmet"
     orcid: "https://orcid.org/0000-0002-5772-4734"
-version: "2.3.0"
+version: "2.3.1"
 repository-code: "https://github.com/ahmetbengoz/warehouse-cutoff-notice"
 keywords:
   - order fulfillment
